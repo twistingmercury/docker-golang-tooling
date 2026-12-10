@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.27.5] - 2026-12-10
+
+### Changed
+
+- Base image bumped from Go 1.27.4 to 1.27.5 (`golang:1.27.5-alpine3.24`)
+
 ## [1.27.3] - 2026-10-23
 
 ### Added
