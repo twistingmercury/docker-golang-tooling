@@ -1,4 +1,4 @@
-FROM golang:1.27.4-alpine3.24@sha256:0a5f7fe796599ff487605987432e7619ae45beeb2fba4c2ce0b907879932aebf
+FROM golang:1.27.5-alpine3.24@sha256:b06f2e2c1335c73a9a528db388690cf5190e2d93d1352bfe962ddd2cfc21b968
 
 ARG BUILD_DATE
 ARG VCS_REF
@@ -12,7 +12,7 @@ LABEL org.opencontainers.image.title="golang-tooling" \
     org.opencontainers.image.created="${BUILD_DATE}" \
     org.opencontainers.image.revision="${VCS_REF}" \
     org.opencontainers.image.version="${VERSION}" \
-    org.opencontainers.image.base.name="golang:1.27.3-alpine3.24@sha256:b8c9b82affbbb82a020bbcf998dad2ba9516944ac7e883524642a481a9505e9c"
+    org.opencontainers.image.base.name="golang:1.27.5-alpine3.24@sha256:b06f2e2c1335c73a9a528db388690cf5190e2d93d1352bfe962ddd2cfc21b968"
 
 RUN apk add --no-cache git ca-certificates bash gcc musl-dev \
     && apk add --no-cache shellcheck=0.11.0-r1 make=4.4.1-r4 \

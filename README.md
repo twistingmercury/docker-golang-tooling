@@ -2,7 +2,7 @@
 
 > **Maturity Level**: Basic - Go build image with security and linting tools.
 >
-> **Version**: v1.27.3
+> **Version**: v1.27.5
 >
 > - **Emerging**: Prototype, not production-ready, expect breaking changes
 > - **Basic**: Production-ready but actively evolving, expect minor version changes
@@ -27,7 +27,7 @@ Use it as the build stage of your own Dockerfile. Grab it from GitHub Container
 Registry:
 
 ```bash
-docker pull ghcr.io/twistingmercury/golang-tooling:go1.27.3
+docker pull ghcr.io/twistingmercury/golang-tooling:go1.27.5
 ```
 
 > I recommend not using `latest` for production builds. Pin the image to the
@@ -106,4 +106,4 @@ The published image tags are:
 
 - `latest` - the most recent build
 - **(RECOMMENDED)** `go{GO_VERSION}` - the Go version of the pinned base image
-  in the `Dockerfile` (for example, `go1.27.3`)
+  in the `Dockerfile` (for example, `go1.27.5`)
